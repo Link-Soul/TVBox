@@ -14,16 +14,17 @@
       "quickSearch": 0,
       "changeable": 1,
       "ext": "Douban"
-    },{
-      key: '潮流',
-      name: '潮流┃APP',
-      type: 3,
-      api: 'csp_AppRJ',
-      searchable: 1,
-      changeable: 1,
-      quickSearch: 1,
-      ext: 'http:\/\/v.rbotv.cn',
-      jar: 'https:\/\/tv.菜妮丝.top\/jar\/feimao0528.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0'
+    },
+    {
+      "key": "潮流",
+      "name": "潮流┃APP",
+      "type": 3,
+      "api": "csp_AppRJ",
+      "searchable": 1,
+      "changeable": 1,
+      "quickSearch": 1,
+      "ext": "http://v.rbotv.cn",
+      "jar": "https://tv.菜妮丝.top/jar/feimao0528.jar;md5;b81a5747f91e7169bdc7e3f68bd995e0"
     },
     {
       "name": "更新日期:【侏罗纪】",
